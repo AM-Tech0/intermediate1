@@ -33,7 +33,7 @@ const Form = () => {
   }
   return (
     <div className="w-full h-full">
-      <h1>Introduction Form</h1>
+      <h1 className="text-center text-3xl font-bold my-2">Introduction Form</h1>
       <form
         onSubmit={submit}
         className="flex flex-col items-center gap-2 w-full "
@@ -89,7 +89,11 @@ const Form = () => {
             onChange={changeHandler}
             value={form.country}
             id="count"
-            className="border-sky-500 w-full h-full focus:outline-sky-700 border rounded p-1"
+            className="
+      w-full p-2 rounded-lg border border-sky-500
+      bg-white text-gray-700 focus:outline-sky-600
+      cursor-pointer shadow-sm
+    "
           >
             <option>Select</option>
             <option value="India">India</option>
@@ -155,51 +159,57 @@ const Form = () => {
             className="border-sky-500 w-full h-full focus:outline-sky-700 border rounded p-1"
           ></input>
         </div>
-        <div className="flex flex-col justify-start items-start w-[70%] gap-2">
+        <div className="flex flex-col justify-start items-start w-[70%] gap-2 bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-5 border border-blue-300">
           <label className="font-bold mb-2">By Email</label>
-          <div className="flex gap-3 justify-start place-items-baseline ">
+          <div className="flex gap-3 justify-start p-3 place-items-baseline hover:bg-blue-100 transition duration-300 border border-transparent hover:border-blue-300 rounded-md ">
             <input
               type="checkbox"
               onChange={changeHandler}
               name="comments"
               checked={form.comments}
-              className="w-4 h-4"
+              className="w-4 h-4 cursor-pointer"
+              id="co"
             ></input>
-            <div>
-              <p className="font-semibold">Comments</p>
-              <p className="text-slate-500">
+            <div  >
+              <label htmlFor="co" className="font-semibold cursor-pointer">Comments</label>
+              <br></br>
+              <label htmlFor="co" className="text-slate-500 cursor-pointer">
                 Get notified when someone post a comment on a posting.
-              </p>
+              </label>
             </div>
           </div>
-          <div className="flex gap-3 justify-start place-items-baseline ">
+          <div className="w-full flex gap-3 justify-start px-3 place-items-baseline hover:bg-blue-100 transition duration-300 border border-transparent hover:border-blue-300 rounded-md ">
             <input
               type="checkbox"
               onChange={changeHandler}
               name="candidates"
               checked={form.candidates}
               className="w-4 h-4"
+              id="can"
             ></input>
             <div>
-              <p className="font-semibold">Candidates</p>
-              <p className="text-slate-500">
+              <label htmlFor="can" className="font-semibold cursor-pointer">Candidates</label>
+              <br></br>
+              <label htmlFor="can" className="text-slate-500 cursor-pointer">
                 Get notified when a candidate appiles for job.
-              </p>
+              </label>
             </div>
           </div>
-          <div className="flex gap-3 justify-start place-items-baseline ">
+          <div className="flex gap-3 justify-start p-3 place-items-baseline hover:bg-blue-100 transition duration-300 border border-transparent hover:border-blue-300 rounded-md ">
             <input
               type="checkbox"
               onChange={changeHandler}
               name="offers"
               checked={form.offers}
               className="w-4 h-4"
+              id="off"
             ></input>
             <div>
-              <p className="font-semibold">Offers</p>
-              <p className="text-slate-500">
+              <label htmlFor="off" className="font-semibold cursor-pointer">Offers</label>
+              <br></br>
+              <label htmlFor="off" className="text-slate-500 cursor-pointer">
                 Get notified when a candidate accepts or rejects an offer.
-              </p>
+              </label>
             </div>
           </div>
         </div>
